@@ -16,7 +16,7 @@ from phonekit.game import drop, named, set_bool
 ICON = os.path.join(HERE, 'icon.png')
 # Circle: a list page goes back to the page it was opened from
 PARENTS = {1: 0, 2: 0, 3: 2, 4: 3, 5: 4, 6: 0, 7: 6, 8: 0}
-app = App(name='FruitSlice', slug='fruitslice', glyph='APP_ICON_MAP_SMALL', icon=ICON, version='0.1.2', author='rigid94',
+app = App(name='FruitSlice', slug='fruitslice', glyph='APP_ICON_MAP_SMALL', icon=ICON, version='0.1.3', author='rigid94',
           description="Order Domino's delivery and track it from the phone. Unofficial, cash at the door.",
           parents=PARENTS, **look.app_args())
 look.use(app, {0: 'FruitSlice', 1: 'Your details', 2: 'Menu', 3: 'Menu', 4: 'Size', 5: 'Toppings', 6: 'Cart', 7: 'Checkout', 8: 'Tracker'})
